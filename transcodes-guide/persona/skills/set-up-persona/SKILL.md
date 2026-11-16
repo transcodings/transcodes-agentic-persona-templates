@@ -17,7 +17,7 @@ description: Create or edit a Persona in Desktop — use when asked to make, gen
    - Planner: “I turn a request into a spec — problem, user, success, non-goals, then a recommendation.”
 5. Add Guidelines as must / never policy. One file per standing standard. The description line is when that Guideline loads. Example: Designer never hardcodes hex. Planner never invents a ship date.
 6. Add a Skill per repeatable job. The Skill name is lowercase kebab-case and matches its folder. Include trigger, steps, and a done check. Example: Designer `design-review`. Planner `write-spec`.
-7. On Standard, Generate or Edit with AI is a draft. They read and correct it before Apply.
+7. Generate or Edit with AI spends a credit and returns a draft. They read and correct it before Apply. Upgrade to create unlimited custom Personas.
 8. Link every Knowledge Base this Persona should read. Linking is on the Persona, not implied by creating a library.
 9. Save. Tell them the Persona is only in the Desktop library until Apply. Next skill is apply-persona. After that Apply, Improve Persona Instruction and Rules Automatically lets the project chat propose Instruction and Guideline changes. That path is tune-persona.
 

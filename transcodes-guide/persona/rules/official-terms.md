@@ -18,8 +18,9 @@ description: Load when naming any Transcodes screen, button, file, or action
 - Ask to save conversations and outputs — adds `transcodes-knowledge-save` and `transcodes-knowledge-maintenance`.
 - Improve Persona Instruction and Rules Automatically — adds `transcodes-persona-tune`.
 - How To Use — seven chapters in the profile menu.
-- Sync to Cloud. Get Latest. Undo My Changes.
-- Organization — Members, Personas, Knowledge Bases.
+- Sync to Cloud. Sync Latest. Undo Changes. Version History.
+- Organization — Members, Personas, Knowledge Bases, Migration, Organization.
+- Migration — Copy Selected. Migrate From Local Device. Start from Scratch. Included.
 - Status: Local Only, Organization Only, Local Changes, Update Available, Conflict, In Sync.
 - Plugin. Settings → Plugin. Install, Installed, Not Installed, Update, Remove.
 - Plugin command: `/transcodes` in Claude, Cursor, Antigravity. `$transcodes` in ChatGPT.

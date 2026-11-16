@@ -38,10 +38,10 @@ description: Give the product map — use when asked what Transcodes is, what a 
    - Persona — Instruction, Guideline, Skill. Point back to the Designer and Planner fill-in above.
    - Knowledge Base — documents and contents with required keywords, linked to a Persona.
    - Apply to a project — the required step. Folder + AIs + This workspace only → the three Advanced checks → restart → check question. Apply the Designer Persona to the design repo, the Planner Persona to the spec folder. Same AI, different folder, different job. The save check lets that chat update the linked Knowledge Base. The improve check lets that chat tune the Instruction and Guidelines. Both need Apply.
-   - Versioning — Organization tables. Personas get revisions. Knowledge Bases get one tagged latest copy.
-   - Organization — members, invites, plan. Standard for cloud and seats.
+   - Versioning — Organization tables. Sync to Cloud (Standard) makes this device the next team copy. Sync Latest brings that copy here and keeps a different local file as backup. Personas get revisions. Knowledge Bases get one tagged latest copy.
+   - Organization — members, invites, plan, and Migration. Migration copies the old Local library into this organization's workspace on this device. It does not upload. Sync to Cloud is the step that shares it with the team.
    - Plugin — Desktop Settings → Plugin → Install on each AI, restart that AI, then `/transcodes` (Claude, Cursor, Antigravity) or `$transcodes` (ChatGPT).
-4. Plans: Free is unlimited local Personas and Knowledge Bases, and local Apply. Standard is cloud sync, team invites, AI document summaries, and AI Persona edits. Standard is $6 per member per month. Do not invent another price.
+4. Plans: Free is unlimited local Personas and Knowledge Bases, and local Apply, with no sign-in. Every Sync to Cloud, including the first upload and later updates, needs Standard. Copies already in the organization can still be downloaded on Free with Sync Latest. Custom AI Persona creation spends credits. Upgrade to create unlimited Personas. Standard is also team invites, AI document summaries, and AI Persona edits. Standard is $6 per member per month. Do not invent another price. Free does not include one cloud Persona or one cloud Knowledge Base.
 5. How To Use in the profile menu has the same seven chapters, with videos. Mention it as a picture they can open later. Do not send them there instead of explaining.
 6. If they have no project Apply yet, walk apply-persona now: Persona, linked Knowledge Base, folder, AIs, Apply to Workspace. Do not end on a map.
 
