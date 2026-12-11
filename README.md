@@ -60,6 +60,18 @@ Repeat the Guideline and Skill copies for each app you use. Open that project in
 | [landing-seo-geo-aeo-checker](landing-seo-geo-aeo-checker) | Audits a landing site across technical SEO, relevance, authority, GEO, and AEO, then writes what to improve.       |
 | [security-audit](security-audit)                           | Audits a codebase for trust-boundary failures with Cloudflare's security-audit skill, then writes the source-backed findings and the smallest fix into a PDF. |
 
+## Guides (PDF)
+
+Step-by-step setup guides in Korean. Each folder holds the PDF and a short README.
+
+| Folder | What it covers |
+| ------ | -------------- |
+| [guides/markitdown-setting-guide](guides/markitdown-setting-guide) | Convert PDF, Excel, PowerPoint, and Word files to Markdown with MarkItDown, then give them to your AI or connect it over MCP. |
+| [guides/kordoc-setting-guide](guides/kordoc-setting-guide) | Let Claude and Codex read HWP and HWPX files with kordoc. |
+| [guides/gpt-writing-modes-guide](guides/gpt-writing-modes-guide) | Set up nine ChatGPT writing modes such as /HUMAN and /HOOK at once. |
+| [guides/gpt-writing-combos-guide](guides/gpt-writing-combos-guide) | Five ways to combine three writing modes for real work. |
+| [guides/ai-5-settings-guide](guides/ai-5-settings-guide) | Five settings for Claude and ChatGPT, from the desktop app to scheduled tasks. |
+
 ## Template format
 
 The app reads `index.json` and each folder’s `metadata.json`.
